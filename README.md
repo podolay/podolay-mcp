@@ -121,7 +121,7 @@ support@podolay.com · [podolay.com/en/support](https://podolay.com/en/support)
 ## Also for developers
 
 - **Layout API (PodoVDP)** — render templates with your data to PDF over HTTP: [podolay.com/en/developers/api](https://podolay.com/en/developers/api), SDKs [`@podolay/layout-api`](https://www.npmjs.com/package/@podolay/layout-api) (npm) and [`podolay-layout`](https://pypi.org/project/podolay-layout/) (PyPI).
-- **Using PodoLay from AI agents:** [podolay.com/en/developers/ai-agents](https://podolay.com/en/developers/ai-agents)
+- **User guide — connecting ChatGPT, Claude and other assistants:** [podolay.com/en/support/manual/190-web-ai-assistant](https://podolay.com/en/support/manual/190-web-ai-assistant)
 
 ---
 
