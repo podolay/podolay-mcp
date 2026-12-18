@@ -116,7 +116,7 @@ Each request sends layout content (text, objects, page details) to the AI servic
 
 ## Support
 
-support@podo.it.kr · [podolay.com/en/support](https://podolay.com/en/support)
+support@podolay.com · [podolay.com/en/support](https://podolay.com/en/support)
 
 ## Also for developers
 
